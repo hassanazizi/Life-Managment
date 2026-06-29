@@ -1,0 +1,6 @@
+{
+  "name": "مدیریت زندگی",
+  "description": "سیستم مدیریت مالی شخصی و یادآور کارها فروهر",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
