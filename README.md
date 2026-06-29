@@ -1,21 +1,79 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 💰 اپلیکیشن مدیریت مخارج و یادآور کارها (Life Management App)
 
-# Run and deploy your AI Studio app
+![Logo](https://github.com/hassanazizi/Life-Managment/blob/main/app/src/main/res/drawable/faravahar_life_logo_1782759485813.jpg?raw=true)
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/14b69588-cd25-4632-a2f9-8a9772e94e47
+## 📌 معرفی پروژه
 
-## Run Locally
+این اپلیکیشن یک ابزار جامع برای **مدیریت زندگی روزمره** است که به کاربران کمک می‌کند:
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+- مخارج و درآمدهای خود را ثبت و مدیریت کنند  
+- گزارش‌های دقیق مالی دریافت کنند  
+- کارها و یادآورهای روزانه را زمان‌بندی کنند  
+- اعلان‌های هوشمند قبل از زمان انجام کار دریافت کنند  
 
+هدف این برنامه ساده‌سازی مدیریت مالی و افزایش بهره‌وری شخصی است.
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+---
+
+## ✨ قابلیت‌های اصلی
+
+### 💸 مدیریت مخارج و درآمد
+- ثبت درآمد و هزینه به صورت جداگانه
+- دسته‌بندی تراکنش‌ها (خوراک، حمل‌ونقل، خرید، تفریح و ...)
+- امکان افزودن دسته‌بندی جدید
+- ثبت تاریخ و ساعت دقیق تراکنش‌ها
+- نمایش موجودی کلی (Balance)
+
+---
+
+### 📊 گزارش‌گیری پیشرفته
+- نمودار هزینه‌ها به صورت روزانه، هفتگی و ماهانه
+- نمایش درصد هر دسته هزینه
+- تحلیل بیشترین نوع هزینه
+- مشاهده روند مالی کاربر
+
+---
+
+### 📅 یادآور کارها (Task Reminder)
+- ایجاد یادآور با تاریخ و ساعت
+- امکان ویرایش و حذف یادآورها
+- تنظیم تکرار (روزانه / هفتگی / ماهانه)
+- اعلان هوشمند
+
+---
+
+### 🔔 سیستم اعلان (Notification System)
+- ارسال نوتیفیکیشن ۳۰ دقیقه قبل از انجام کار
+- هشدار در زمان دقیق انجام کار
+- یادآوری‌های قابل تنظیم
+
+---
+
+### 📈 داشبورد هوشمند
+- نمایش خلاصه وضعیت مالی
+- آخرین تراکنش‌ها
+- کارهای نزدیک (Upcoming Tasks)
+- نمودار سریع مصرف ماهانه
+
+---
+
+### 👤 پروفایل کاربری
+- اطلاعات کاربر
+- تنظیمات شخصی
+- تغییر واحد پول
+- مدیریت اعلان‌ها
+
+---
+
+### ⚙️ تنظیمات
+- حالت تاریک / روشن (Dark / Light Mode)
+- فعال/غیرفعال کردن نوتیفیکیشن‌ها
+- بکاپ و بازیابی اطلاعات
+
+---
+
+## 📥 دانلود اپلیکیشن
+
+👉 لینک دانلود نسخه آخر:
